@@ -1,6 +1,6 @@
 [tools]
 ruby = "4.0.10"
-prek = "0.6.0"
+prek = "0.6.1"
 d2 = "v0.10.1"
 
 [tasks.'bundle:install']
