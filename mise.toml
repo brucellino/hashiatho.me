@@ -1,7 +1,7 @@
 [tools]
 ruby = "4.0.10"
 prek = "0.6.0"
-d2 = "v0.10.1"
+d2 = "v0.11.0"
 
 [tasks.'bundle:install']
 description = "Install gem dependencies"
