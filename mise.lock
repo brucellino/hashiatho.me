@@ -3,50 +3,50 @@
 lockfile_version = 1
 
 [[tools.d2]]
-version = "v0.10.1"
+version = "v0.11.0"
 backend = "aqua:d2lang/d2"
-specifiers = ["v0.10.1"]
+specifiers = ["v0.11.0"]
 
 [tools.d2."platforms.linux-arm64"]
-checksum = "sha256:028c6712ea58c40a909b448f1bbfa9fead88a07f16480bee3f6ed6db53ce2c8e"
-url = "https://github.com/d2lang/d2/releases/download/v0.10.1/d2-v0.10.1-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/d2lang/d2/releases/assets/813488932"
+checksum = "sha256:8720aed8dde8b69508fb6d4dd860db1788bf22732cd2e08c127c1e7cdff59d8e"
+url = "https://github.com/d2lang/d2/releases/download/v0.11.0/d2-v0.11.0-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/d2lang/d2/releases/assets/856213289"
 provenance = "github-attestations"
 
 [tools.d2."platforms.linux-arm64-musl"]
-checksum = "sha256:028c6712ea58c40a909b448f1bbfa9fead88a07f16480bee3f6ed6db53ce2c8e"
-url = "https://github.com/d2lang/d2/releases/download/v0.10.1/d2-v0.10.1-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/d2lang/d2/releases/assets/813488932"
+checksum = "sha256:8720aed8dde8b69508fb6d4dd860db1788bf22732cd2e08c127c1e7cdff59d8e"
+url = "https://github.com/d2lang/d2/releases/download/v0.11.0/d2-v0.11.0-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/d2lang/d2/releases/assets/856213289"
 provenance = "github-attestations"
 
 [tools.d2."platforms.linux-x64"]
-checksum = "sha256:4a1660ec19c85ff359e7345524f4707bd9884fd891daeea656f5ff8640956403"
-url = "https://github.com/d2lang/d2/releases/download/v0.10.1/d2-v0.10.1-linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/d2lang/d2/releases/assets/813488706"
+checksum = "sha256:ea30b3d25ff70632f54f57d53970c8e782d50ae5448f3328897feea1fc280460"
+url = "https://github.com/d2lang/d2/releases/download/v0.11.0/d2-v0.11.0-linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/d2lang/d2/releases/assets/856213097"
 provenance = "github-attestations"
 
 [tools.d2."platforms.linux-x64-musl"]
-checksum = "sha256:4a1660ec19c85ff359e7345524f4707bd9884fd891daeea656f5ff8640956403"
-url = "https://github.com/d2lang/d2/releases/download/v0.10.1/d2-v0.10.1-linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/d2lang/d2/releases/assets/813488706"
+checksum = "sha256:ea30b3d25ff70632f54f57d53970c8e782d50ae5448f3328897feea1fc280460"
+url = "https://github.com/d2lang/d2/releases/download/v0.11.0/d2-v0.11.0-linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/d2lang/d2/releases/assets/856213097"
 provenance = "github-attestations"
 
 [tools.d2."platforms.macos-arm64"]
-checksum = "sha256:2584f207ac2d8ccd8fb5caee1312e4dd88c8d4d00102641e3be144c9cd211bbe"
-url = "https://github.com/d2lang/d2/releases/download/v0.10.1/d2-v0.10.1-macos-arm64.tar.gz"
-url_api = "https://api.github.com/repos/d2lang/d2/releases/assets/813489385"
+checksum = "sha256:d36b9d028b62578224aae55c102a1919ef9dc77fb404723e488456aebafa676b"
+url = "https://github.com/d2lang/d2/releases/download/v0.11.0/d2-v0.11.0-macos-arm64.tar.gz"
+url_api = "https://api.github.com/repos/d2lang/d2/releases/assets/856213644"
 provenance = "github-attestations"
 
 [tools.d2."platforms.macos-x64"]
-checksum = "sha256:7a99bf82b7a98560236c5d0893edaf6117895d902d35d30749d5da53dcd019f5"
-url = "https://github.com/d2lang/d2/releases/download/v0.10.1/d2-v0.10.1-macos-amd64.tar.gz"
-url_api = "https://api.github.com/repos/d2lang/d2/releases/assets/813489161"
+checksum = "sha256:bc9c3629aa76873f99049e6e2b82302856b2f99f44db8ddeaec3bb4a11d9994b"
+url = "https://github.com/d2lang/d2/releases/download/v0.11.0/d2-v0.11.0-macos-amd64.tar.gz"
+url_api = "https://api.github.com/repos/d2lang/d2/releases/assets/856213493"
 provenance = "github-attestations"
 
 [tools.d2."platforms.windows-x64"]
-checksum = "sha256:4a5e0b0bae2214e431291c338c652b2fab4f0e943223faefc781161ac1903854"
-url = "https://github.com/d2lang/d2/releases/download/v0.10.1/d2-v0.10.1-windows-amd64.tar.gz"
-url_api = "https://api.github.com/repos/d2lang/d2/releases/assets/813489694"
+checksum = "sha256:a6a0c400a561bd10d4cecea772a3f61b301314ff5b22714de36a1073e50a2440"
+url = "https://github.com/d2lang/d2/releases/download/v0.11.0/d2-v0.11.0-windows-amd64.tar.gz"
+url_api = "https://api.github.com/repos/d2lang/d2/releases/assets/856213795"
 provenance = "github-attestations"
 
 [[tools.prek]]
